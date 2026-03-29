@@ -18,6 +18,8 @@ This version keeps the essential programme facts from the official site and reor
 ```text
 app.py
 requirements.txt
+Dockerfile
+.dockerignore
 README.md
 static/
   css/site.css
@@ -52,6 +54,19 @@ python -m unittest tests/test_routes.py
 
 ```bash
 python app.py
+```
+
+## Run with Docker (Gunicorn)
+
+```bash
+docker build -t cuhk-nm-site .
+docker run --rm -p 8000:8000 cuhk-nm-site
+```
+
+Then open:
+
+```text
+http://127.0.0.1:8000
 ```
 
 Then open:
