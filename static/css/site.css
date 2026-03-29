@@ -1,0 +1,84 @@
+:root {
+    color-scheme: light;
+}
+
+body {
+    background:
+        radial-gradient(circle at top, rgba(244, 114, 182, 0.14), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.12), transparent 32%),
+        linear-gradient(180deg, #f8fafc 0%, #f8fafc 100%);
+    color: #1e293b;
+}
+
+img {
+    display: block;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    a,
+    button,
+    details,
+    img {
+        transition: all 180ms ease;
+    }
+}
+
+::selection {
+    background: rgba(217, 70, 239, 0.25);
+}
+
+/* Light-theme overrides for legacy dark utility classes kept in templates. */
+.bg-slate-950,
+.bg-slate-950\/80,
+.bg-slate-950\/90,
+.bg-slate-950\/95,
+.bg-slate-900,
+.bg-slate-900\/40,
+.bg-slate-900\/50,
+.bg-slate-900\/60,
+.bg-slate-900\/70,
+.bg-slate-900\/80,
+.bg-white\/5 {
+    background-color: #ffffff !important;
+}
+
+.border-white\/10,
+.border-white\/15,
+.border-fuchsia-400\/20 {
+    border-color: #e2e8f0 !important;
+}
+
+.text-slate-100,
+.text-slate-200,
+.text-slate-300,
+.text-slate-400,
+.text-white {
+    color: #1e293b !important;
+}
+
+.bg-gradient-to-r.text-white,
+.bg-gradient-to-br.text-white,
+a.bg-gradient-to-r,
+a.bg-gradient-to-br {
+    color: #ffffff !important;
+}
+
+.text-sky-300,
+.text-fuchsia-300,
+.text-fuchsia-200,
+.text-amber-300 {
+    color: #334155 !important;
+}
+
+.hover\:text-sky-200:hover,
+.hover\:text-sky-600:hover,
+.hover\:text-fuchsia-200:hover,
+.hover\:text-fuchsia-300:hover,
+.hover\:text-fuchsia-600:hover {
+    color: #0f172a !important;
+}
+

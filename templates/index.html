@@ -1,0 +1,119 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="relative overflow-hidden">
+    <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1600&q=80" alt="Students collaborating with laptops" class="h-full w-full object-cover opacity-30">
+        <div class="absolute inset-0 bg-gradient-to-br from-white/90 via-white/80 to-fuchsia-100/70"></div>
+    </div>
+
+    <div class="relative mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-[1.1fr_0.9fr] lg:px-8 lg:py-28">
+        <div class="space-y-8">
+            <span class="inline-flex rounded-full border border-fuchsia-400/30 bg-fuchsia-500/10 px-4 py-2 text-sm font-medium text-fuchsia-200">MSc in New Media, CUHK</span>
+            <div class="space-y-6">
+                <p class="text-sm font-semibold uppercase tracking-[0.4em] text-sky-300">{{ site.university }}</p>
+                <h1 class="max-w-4xl text-5xl font-black leading-tight text-white md:text-6xl">Design the future of communication with the <span class="bg-gradient-to-r from-fuchsia-400 to-sky-300 bg-clip-text text-transparent">{{ site.program_name }}</span>.</h1>
+                <p class="max-w-2xl text-lg leading-8 text-slate-300">{{ site.tagline }}</p>
+            </div>
+            <div class="flex flex-wrap gap-4">
+                <a href="{{ url_for('program') }}" class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-950 shadow-glow">Explore the programme</a>
+                <a href="{{ site.apply_url }}" target="_blank" rel="noreferrer" class="rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10">Apply on the CUHK portal</a>
+            </div>
+            <dl class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+                {% for fact in program_facts %}
+                    <div class="rounded-3xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+                        <dt class="text-sm text-slate-400">{{ fact.label }}</dt>
+                        <dd class="mt-2 text-lg font-semibold text-white">{{ fact.value }}</dd>
+                    </div>
+                {% endfor %}
+            </dl>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-2">
+            <article class="sm:col-span-2 overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 shadow-glow backdrop-blur">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80" alt="Students walking through a modern campus" class="h-64 w-full object-cover">
+                <div class="space-y-3 p-6">
+                    <p class="text-xs font-semibold uppercase tracking-[0.35em] text-fuchsia-300">Why applicants choose this path</p>
+                    <h2 class="text-2xl font-bold text-white">A compact degree built for strategic, digital, and creative growth.</h2>
+                    <p class="text-sm leading-7 text-slate-300">The official programme structure combines communication theory, research, technology trends, content development, and data-informed practice in a flexible taught format.</p>
+                </div>
+            </article>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Team workshop around a table" class="h-56 w-full rounded-[2rem] object-cover shadow-glow">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Digital media brainstorming on sticky notes" class="h-56 w-full rounded-[2rem] object-cover shadow-glow">
+        </div>
+    </div>
+</section>
+
+<section class="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+    <div class="grid gap-6 lg:grid-cols-3">
+        <article class="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <p class="text-sm font-semibold uppercase tracking-[0.35em] text-sky-300">Essential facts</p>
+            <h2 class="mt-4 text-3xl font-bold text-white">A modern postgraduate experience with clear structure.</h2>
+            <p class="mt-4 text-sm leading-7 text-slate-300">The programme is a taught degree designed to help students respond to continuous technological change across industries and job markets.</p>
+        </article>
+        <article class="rounded-[2rem] border border-white/10 bg-gradient-to-br from-fuchsia-500/15 to-sky-500/10 p-8">
+            <p class="text-sm font-semibold uppercase tracking-[0.35em] text-fuchsia-300">Career-facing learning</p>
+            <h2 class="mt-4 text-2xl font-bold text-white">Learn to connect insight, storytelling, and digital execution.</h2>
+            <p class="mt-4 text-sm leading-7 text-slate-300">Students work across communication research, new technologies, multimedia content, and digital ecology while building practical fluency for evolving media roles.</p>
+        </article>
+        <article class="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <p class="text-sm font-semibold uppercase tracking-[0.35em] text-amber-300">Flexible format</p>
+            <h2 class="mt-4 text-2xl font-bold text-white">Designed for aspiring graduates and working professionals alike.</h2>
+            <p class="mt-4 text-sm leading-7 text-slate-300">Core classes are commonly arranged in evenings or on Saturdays, supporting applicants who want an academically rigorous yet workable study rhythm.</p>
+        </article>
+    </div>
+</section>
+
+<section class="mx-auto grid max-w-7xl gap-16 px-6 py-8 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
+    <div>
+        <p class="text-sm font-semibold uppercase tracking-[0.35em] text-fuchsia-300">What you will build</p>
+        <h2 class="mt-4 text-4xl font-bold text-white">Three outcomes that make the programme recruitment-ready.</h2>
+        <p class="mt-4 max-w-xl text-sm leading-7 text-slate-300">The official programme goals point to a blend of communication theory, technology awareness, and applied digital problem-solving. Here is how that translates for prospective students.</p>
+    </div>
+    <div class="grid gap-5 md:grid-cols-3">
+        {% for goal in featured_goals %}
+            <article class="rounded-[2rem] border border-white/10 bg-white/5 p-6">
+                <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-fuchsia-500 to-sky-500 text-lg font-bold text-white">{{ loop.index }}</div>
+                <p class="mt-5 text-sm leading-7 text-slate-300">{{ goal }}</p>
+            </article>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+    <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+        <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.35em] text-sky-300">Visual campus story</p>
+            <h2 class="mt-3 text-4xl font-bold text-white">See the energy behind the learning environment.</h2>
+        </div>
+        <a href="{{ url_for('student_life') }}" class="text-sm font-semibold text-fuchsia-300 hover:text-fuchsia-200">Visit Student Life →</a>
+    </div>
+    <div class="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=900&q=80" alt="Students walking between classes" class="h-80 w-full rounded-[2rem] object-cover">
+        <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=80" alt="Study session in a bright atrium" class="h-80 w-full rounded-[2rem] object-cover">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80" alt="Creative team presenting digital work" class="h-80 w-full rounded-[2rem] object-cover">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="Students in discussion during a workshop" class="h-80 w-full rounded-[2rem] object-cover">
+    </div>
+</section>
+
+<section class="mx-auto max-w-7xl px-6 pb-24 lg:px-8">
+    <div class="grid gap-8 rounded-[2rem] border border-white/10 bg-white/5 p-8 lg:grid-cols-[1fr_0.8fr] lg:p-10">
+        <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.35em] text-amber-300">Next steps</p>
+            <h2 class="mt-4 text-4xl font-bold text-white">Move from curiosity to application.</h2>
+            <p class="mt-4 max-w-2xl text-sm leading-7 text-slate-300">Start with the curriculum, review English-language and document requirements, then head to the Graduate School portal when you are ready to apply.</p>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+            <a href="{{ url_for('admissions') }}" class="rounded-[1.75rem] border border-white/10 bg-slate-900/70 p-6 transition hover:border-fuchsia-400/40 hover:bg-slate-900">
+                <p class="text-lg font-semibold text-white">Admissions</p>
+                <p class="mt-2 text-sm leading-7 text-slate-400">Requirements, timing, fees, and FAQs in one place.</p>
+            </a>
+            <a href="{{ url_for('contact') }}" class="rounded-[1.75rem] border border-white/10 bg-slate-900/70 p-6 transition hover:border-sky-400/40 hover:bg-slate-900">
+                <p class="text-lg font-semibold text-white">Contact</p>
+                <p class="mt-2 text-sm leading-7 text-slate-400">Reach the programme team and official channels.</p>
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
